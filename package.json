@@ -1,0 +1,15 @@
+{
+  "name": "cotizaciones-py",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agregador de cotizaciones de entidades financieras de Paraguay -> rates.json (para la app Calculadora de Precios).",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node src/aggregate.js",
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
